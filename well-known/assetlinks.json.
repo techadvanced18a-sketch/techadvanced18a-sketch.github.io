@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.techadvanced18a_sketch.twa",
+      "sha256_cert_fingerprints": [
+        "03:D6:7A:73:79:59:7D:14:40:59:B2:7B:BF:7F:BB:12:D3:63:46:A5:98:C8:13:80:C2:45:C1:EC:18:95:A8:20"
+      ]
+    }
+  }
+]
